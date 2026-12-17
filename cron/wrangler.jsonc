@@ -1,0 +1,13 @@
+{
+  "name": "tubealert-update",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "triggers": {
+    "crons": ["1 * * * *", "*/2 * * * *"]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": true }
+  }
+  // Secret (not in source): npx wrangler secret put UPDATE_KEY
+}
